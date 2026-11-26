@@ -1,0 +1,700 @@
+{
+ "peaks_in_extract": 12591,
+ "named": 10377,
+ "after_dedupe": 9602,
+ "no_model": 0,
+ "below_cut": 3418,
+ "measured": true,
+ "official": 4357,
+ "osm_only": 1827,
+ "kept": 6184,
+ "files": 171,
+ "total_bytes": 655609,
+ "largest_file": "peaks-n50w116.json",
+ "per_file": {
+  "peaks-n48w114.json": {
+   "peaks": 1,
+   "bytes": 270
+  },
+  "peaks-n48w115.json": {
+   "peaks": 2,
+   "bytes": 384
+  },
+  "peaks-n48w117.json": {
+   "peaks": 1,
+   "bytes": 289
+  },
+  "peaks-n48w118.json": {
+   "peaks": 2,
+   "bytes": 362
+  },
+  "peaks-n48w119.json": {
+   "peaks": 1,
+   "bytes": 268
+  },
+  "peaks-n48w120.json": {
+   "peaks": 2,
+   "bytes": 376
+  },
+  "peaks-n48w122.json": {
+   "peaks": 5,
+   "bytes": 673
+  },
+  "peaks-n48w124.json": {
+   "peaks": 63,
+   "bytes": 7104
+  },
+  "peaks-n48w125.json": {
+   "peaks": 28,
+   "bytes": 3397
+  },
+  "peaks-n48w126.json": {
+   "peaks": 5,
+   "bytes": 693
+  },
+  "peaks-n49w114.json": {
+   "peaks": 13,
+   "bytes": 1510
+  },
+  "peaks-n49w115.json": {
+   "peaks": 181,
+   "bytes": 17892
+  },
+  "peaks-n49w116.json": {
+   "peaks": 90,
+   "bytes": 8611
+  },
+  "peaks-n49w117.json": {
+   "peaks": 70,
+   "bytes": 7206
+  },
+  "peaks-n49w118.json": {
+   "peaks": 133,
+   "bytes": 13543
+  },
+  "peaks-n49w119.json": {
+   "peaks": 34,
+   "bytes": 3673
+  },
+  "peaks-n49w120.json": {
+   "peaks": 42,
+   "bytes": 4391
+  },
+  "peaks-n49w121.json": {
+   "peaks": 46,
+   "bytes": 4786
+  },
+  "peaks-n49w122.json": {
+   "peaks": 153,
+   "bytes": 15382
+  },
+  "peaks-n49w123.json": {
+   "peaks": 141,
+   "bytes": 14166
+  },
+  "peaks-n49w124.json": {
+   "peaks": 140,
+   "bytes": 13602
+  },
+  "peaks-n49w125.json": {
+   "peaks": 68,
+   "bytes": 7393
+  },
+  "peaks-n49w126.json": {
+   "peaks": 177,
+   "bytes": 18633
+  },
+  "peaks-n49w127.json": {
+   "peaks": 58,
+   "bytes": 6092
+  },
+  "peaks-n49w128.json": {
+   "peaks": 9,
+   "bytes": 1151
+  },
+  "peaks-n50w115.json": {
+   "peaks": 164,
+   "bytes": 16034
+  },
+  "peaks-n50w116.json": {
+   "peaks": 336,
+   "bytes": 32937
+  },
+  "peaks-n50w117.json": {
+   "peaks": 123,
+   "bytes": 12726
+  },
+  "peaks-n50w118.json": {
+   "peaks": 105,
+   "bytes": 11042
+  },
+  "peaks-n50w119.json": {
+   "peaks": 45,
+   "bytes": 4637
+  },
+  "peaks-n50w120.json": {
+   "peaks": 32,
+   "bytes": 3502
+  },
+  "peaks-n50w121.json": {
+   "peaks": 36,
+   "bytes": 3757
+  },
+  "peaks-n50w122.json": {
+   "peaks": 42,
+   "bytes": 4498
+  },
+  "peaks-n50w123.json": {
+   "peaks": 154,
+   "bytes": 15285
+  },
+  "peaks-n50w124.json": {
+   "peaks": 147,
+   "bytes": 14705
+  },
+  "peaks-n50w125.json": {
+   "peaks": 103,
+   "bytes": 10065
+  },
+  "peaks-n50w126.json": {
+   "peaks": 79,
+   "bytes": 8034
+  },
+  "peaks-n50w127.json": {
+   "peaks": 109,
+   "bytes": 11398
+  },
+  "peaks-n50w128.json": {
+   "peaks": 41,
+   "bytes": 4672
+  },
+  "peaks-n50w129.json": {
+   "peaks": 6,
+   "bytes": 889
+  },
+  "peaks-n51w115.json": {
+   "peaks": 9,
+   "bytes": 997
+  },
+  "peaks-n51w116.json": {
+   "peaks": 209,
+   "bytes": 20153
+  },
+  "peaks-n51w117.json": {
+   "peaks": 298,
+   "bytes": 30779
+  },
+  "peaks-n51w118.json": {
+   "peaks": 182,
+   "bytes": 18568
+  },
+  "peaks-n51w119.json": {
+   "peaks": 33,
+   "bytes": 3469
+  },
+  "peaks-n51w120.json": {
+   "peaks": 28,
+   "bytes": 3063
+  },
+  "peaks-n51w121.json": {
+   "peaks": 11,
+   "bytes": 1282
+  },
+  "peaks-n51w122.json": {
+   "peaks": 8,
+   "bytes": 949
+  },
+  "peaks-n51w123.json": {
+   "peaks": 17,
+   "bytes": 1923
+  },
+  "peaks-n51w124.json": {
+   "peaks": 40,
+   "bytes": 4224
+  },
+  "peaks-n51w125.json": {
+   "peaks": 63,
+   "bytes": 6606
+  },
+  "peaks-n51w126.json": {
+   "peaks": 71,
+   "bytes": 7414
+  },
+  "peaks-n51w127.json": {
+   "peaks": 44,
+   "bytes": 4658
+  },
+  "peaks-n51w128.json": {
+   "peaks": 10,
+   "bytes": 1135
+  },
+  "peaks-n51w129.json": {
+   "peaks": 1,
+   "bytes": 282
+  },
+  "peaks-n52w116.json": {
+   "peaks": 6,
+   "bytes": 749
+  },
+  "peaks-n52w117.json": {
+   "peaks": 85,
+   "bytes": 8186
+  },
+  "peaks-n52w118.json": {
+   "peaks": 226,
+   "bytes": 23067
+  },
+  "peaks-n52w119.json": {
+   "peaks": 152,
+   "bytes": 15726
+  },
+  "peaks-n52w120.json": {
+   "peaks": 41,
+   "bytes": 4607
+  },
+  "peaks-n52w121.json": {
+   "peaks": 42,
+   "bytes": 4519
+  },
+  "peaks-n52w122.json": {
+   "peaks": 8,
+   "bytes": 1004
+  },
+  "peaks-n52w123.json": {
+   "peaks": 3,
+   "bytes": 498
+  },
+  "peaks-n52w124.json": {
+   "peaks": 3,
+   "bytes": 495
+  },
+  "peaks-n52w125.json": {
+   "peaks": 14,
+   "bytes": 1631
+  },
+  "peaks-n52w126.json": {
+   "peaks": 25,
+   "bytes": 2738
+  },
+  "peaks-n52w127.json": {
+   "peaks": 58,
+   "bytes": 6002
+  },
+  "peaks-n52w128.json": {
+   "peaks": 10,
+   "bytes": 1212
+  },
+  "peaks-n52w129.json": {
+   "peaks": 17,
+   "bytes": 1965
+  },
+  "peaks-n52w130.json": {
+   "peaks": 1,
+   "bytes": 300
+  },
+  "peaks-n52w132.json": {
+   "peaks": 1,
+   "bytes": 298
+  },
+  "peaks-n52w133.json": {
+   "peaks": 1,
+   "bytes": 299
+  },
+  "peaks-n53w118.json": {
+   "peaks": 23,
+   "bytes": 2574
+  },
+  "peaks-n53w119.json": {
+   "peaks": 65,
+   "bytes": 7107
+  },
+  "peaks-n53w120.json": {
+   "peaks": 74,
+   "bytes": 7634
+  },
+  "peaks-n53w121.json": {
+   "peaks": 46,
+   "bytes": 4705
+  },
+  "peaks-n53w122.json": {
+   "peaks": 38,
+   "bytes": 4076
+  },
+  "peaks-n53w123.json": {
+   "peaks": 4,
+   "bytes": 580
+  },
+  "peaks-n53w124.json": {
+   "peaks": 2,
+   "bytes": 389
+  },
+  "peaks-n53w125.json": {
+   "peaks": 10,
+   "bytes": 1180
+  },
+  "peaks-n53w126.json": {
+   "peaks": 13,
+   "bytes": 1529
+  },
+  "peaks-n53w127.json": {
+   "peaks": 26,
+   "bytes": 2853
+  },
+  "peaks-n53w128.json": {
+   "peaks": 53,
+   "bytes": 5443
+  },
+  "peaks-n53w129.json": {
+   "peaks": 6,
+   "bytes": 805
+  },
+  "peaks-n53w130.json": {
+   "peaks": 13,
+   "bytes": 1582
+  },
+  "peaks-n53w131.json": {
+   "peaks": 11,
+   "bytes": 1416
+  },
+  "peaks-n53w132.json": {
+   "peaks": 2,
+   "bytes": 427
+  },
+  "peaks-n53w133.json": {
+   "peaks": 26,
+   "bytes": 3227
+  },
+  "peaks-n53w134.json": {
+   "peaks": 1,
+   "bytes": 302
+  },
+  "peaks-n54w120.json": {
+   "peaks": 4,
+   "bytes": 581
+  },
+  "peaks-n54w121.json": {
+   "peaks": 57,
+   "bytes": 6422
+  },
+  "peaks-n54w122.json": {
+   "peaks": 21,
+   "bytes": 2389
+  },
+  "peaks-n54w123.json": {
+   "peaks": 12,
+   "bytes": 1400
+  },
+  "peaks-n54w124.json": {
+   "peaks": 5,
+   "bytes": 677
+  },
+  "peaks-n54w125.json": {
+   "peaks": 11,
+   "bytes": 1331
+  },
+  "peaks-n54w126.json": {
+   "peaks": 8,
+   "bytes": 1008
+  },
+  "peaks-n54w127.json": {
+   "peaks": 19,
+   "bytes": 2130
+  },
+  "peaks-n54w128.json": {
+   "peaks": 27,
+   "bytes": 2771
+  },
+  "peaks-n54w129.json": {
+   "peaks": 46,
+   "bytes": 4846
+  },
+  "peaks-n54w130.json": {
+   "peaks": 36,
+   "bytes": 3833
+  },
+  "peaks-n54w131.json": {
+   "peaks": 23,
+   "bytes": 2394
+  },
+  "peaks-n54w133.json": {
+   "peaks": 1,
+   "bytes": 300
+  },
+  "peaks-n55w122.json": {
+   "peaks": 27,
+   "bytes": 3132
+  },
+  "peaks-n55w123.json": {
+   "peaks": 4,
+   "bytes": 601
+  },
+  "peaks-n55w124.json": {
+   "peaks": 2,
+   "bytes": 397
+  },
+  "peaks-n55w125.json": {
+   "peaks": 9,
+   "bytes": 1121
+  },
+  "peaks-n55w126.json": {
+   "peaks": 16,
+   "bytes": 1794
+  },
+  "peaks-n55w127.json": {
+   "peaks": 19,
+   "bytes": 2118
+  },
+  "peaks-n55w128.json": {
+   "peaks": 21,
+   "bytes": 2356
+  },
+  "peaks-n55w129.json": {
+   "peaks": 5,
+   "bytes": 685
+  },
+  "peaks-n55w130.json": {
+   "peaks": 17,
+   "bytes": 1900
+  },
+  "peaks-n55w131.json": {
+   "peaks": 7,
+   "bytes": 811
+  },
+  "peaks-n56w123.json": {
+   "peaks": 3,
+   "bytes": 512
+  },
+  "peaks-n56w124.json": {
+   "peaks": 14,
+   "bytes": 1738
+  },
+  "peaks-n56w125.json": {
+   "peaks": 12,
+   "bytes": 1562
+  },
+  "peaks-n56w126.json": {
+   "peaks": 17,
+   "bytes": 2055
+  },
+  "peaks-n56w127.json": {
+   "peaks": 18,
+   "bytes": 2077
+  },
+  "peaks-n56w128.json": {
+   "peaks": 20,
+   "bytes": 2243
+  },
+  "peaks-n56w129.json": {
+   "peaks": 20,
+   "bytes": 2265
+  },
+  "peaks-n56w130.json": {
+   "peaks": 21,
+   "bytes": 2322
+  },
+  "peaks-n56w131.json": {
+   "peaks": 23,
+   "bytes": 2436
+  },
+  "peaks-n56w132.json": {
+   "peaks": 26,
+   "bytes": 2783
+  },
+  "peaks-n56w133.json": {
+   "peaks": 2,
+   "bytes": 371
+  },
+  "peaks-n57w123.json": {
+   "peaks": 2,
+   "bytes": 402
+  },
+  "peaks-n57w124.json": {
+   "peaks": 10,
+   "bytes": 1280
+  },
+  "peaks-n57w125.json": {
+   "peaks": 17,
+   "bytes": 2141
+  },
+  "peaks-n57w126.json": {
+   "peaks": 22,
+   "bytes": 2659
+  },
+  "peaks-n57w127.json": {
+   "peaks": 24,
+   "bytes": 2763
+  },
+  "peaks-n57w128.json": {
+   "peaks": 14,
+   "bytes": 1661
+  },
+  "peaks-n57w129.json": {
+   "peaks": 8,
+   "bytes": 1023
+  },
+  "peaks-n57w130.json": {
+   "peaks": 7,
+   "bytes": 914
+  },
+  "peaks-n57w131.json": {
+   "peaks": 10,
+   "bytes": 1213
+  },
+  "peaks-n57w132.json": {
+   "peaks": 35,
+   "bytes": 3801
+  },
+  "peaks-n57w133.json": {
+   "peaks": 15,
+   "bytes": 1755
+  },
+  "peaks-n58w118.json": {
+   "peaks": 1,
+   "bytes": 290
+  },
+  "peaks-n58w123.json": {
+   "peaks": 1,
+   "bytes": 283
+  },
+  "peaks-n58w124.json": {
+   "peaks": 3,
+   "bytes": 490
+  },
+  "peaks-n58w125.json": {
+   "peaks": 35,
+   "bytes": 3882
+  },
+  "peaks-n58w126.json": {
+   "peaks": 15,
+   "bytes": 1732
+  },
+  "peaks-n58w127.json": {
+   "peaks": 7,
+   "bytes": 891
+  },
+  "peaks-n58w128.json": {
+   "peaks": 5,
+   "bytes": 730
+  },
+  "peaks-n58w129.json": {
+   "peaks": 2,
+   "bytes": 393
+  },
+  "peaks-n58w130.json": {
+   "peaks": 9,
+   "bytes": 1108
+  },
+  "peaks-n58w131.json": {
+   "peaks": 12,
+   "bytes": 1422
+  },
+  "peaks-n58w132.json": {
+   "peaks": 4,
+   "bytes": 605
+  },
+  "peaks-n58w133.json": {
+   "peaks": 3,
+   "bytes": 497
+  },
+  "peaks-n58w134.json": {
+   "peaks": 42,
+   "bytes": 4383
+  },
+  "peaks-n58w135.json": {
+   "peaks": 14,
+   "bytes": 1488
+  },
+  "peaks-n58w138.json": {
+   "peaks": 5,
+   "bytes": 717
+  },
+  "peaks-n59w116.json": {
+   "peaks": 1,
+   "bytes": 285
+  },
+  "peaks-n59w124.json": {
+   "peaks": 1,
+   "bytes": 283
+  },
+  "peaks-n59w126.json": {
+   "peaks": 4,
+   "bytes": 579
+  },
+  "peaks-n59w127.json": {
+   "peaks": 2,
+   "bytes": 381
+  },
+  "peaks-n59w128.json": {
+   "peaks": 4,
+   "bytes": 587
+  },
+  "peaks-n59w129.json": {
+   "peaks": 2,
+   "bytes": 384
+  },
+  "peaks-n59w130.json": {
+   "peaks": 7,
+   "bytes": 903
+  },
+  "peaks-n59w131.json": {
+   "peaks": 4,
+   "bytes": 592
+  },
+  "peaks-n59w132.json": {
+   "peaks": 6,
+   "bytes": 808
+  },
+  "peaks-n59w133.json": {
+   "peaks": 12,
+   "bytes": 1410
+  },
+  "peaks-n59w134.json": {
+   "peaks": 28,
+   "bytes": 3028
+  },
+  "peaks-n59w135.json": {
+   "peaks": 36,
+   "bytes": 3743
+  },
+  "peaks-n59w136.json": {
+   "peaks": 17,
+   "bytes": 1756
+  },
+  "peaks-n59w137.json": {
+   "peaks": 24,
+   "bytes": 2513
+  },
+  "peaks-n59w138.json": {
+   "peaks": 6,
+   "bytes": 788
+  },
+  "peaks-n59w139.json": {
+   "peaks": 4,
+   "bytes": 583
+  },
+  "peaks-n59w140.json": {
+   "peaks": 1,
+   "bytes": 298
+  },
+  "peaks-n60w132.json": {
+   "peaks": 1,
+   "bytes": 266
+  },
+  "peaks-n60w135.json": {
+   "peaks": 3,
+   "bytes": 443
+  },
+  "peaks-n60w138.json": {
+   "peaks": 1,
+   "bytes": 270
+  },
+  "peaks-n60w140.json": {
+   "peaks": 4,
+   "bytes": 587
+  },
+  "peaks-n60w141.json": {
+   "peaks": 4,
+   "bytes": 583
+  }
+ }
+}
