@@ -5,6 +5,7 @@ The peak, trail and description files that ship inside the Terra app, published 
 ## What is here
 - `peaks/`: named peaks of British Columbia and Alberta, one file per degree square. Each record holds an id, name, height, rise above its saddle, position and, where Canadian Geographical Names agrees, a name check.
 - `trails/`: named footpaths from OpenStreetMap, joined end to end and thinned to 15 m.
+- `trailheads/`: the trailheads of British Columbia and Alberta (OpenStreetMap's highway=trailhead points, 466 in all, so far fewer than the real ones), one file per degree square.
 - `words/`: the short description written for each peak, with the sources behind it.
 - `extras/`: Wikidata ids and ranges, and the opening of the Wikipedia article for some peaks.
 
